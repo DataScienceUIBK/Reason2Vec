@@ -1,0 +1,17 @@
+# Versions used for every number in the paper (Python 3.10, CUDA 12.4).
+torch==2.6.0
+transformers==4.51.1
+tokenizers==0.21.1
+peft==0.15.2
+accelerate==1.6.0
+deepspeed==0.16.7
+datasets==4.5.0
+huggingface_hub==0.36.2
+sentence-transformers==5.4.1
+numpy==1.26.4
+faiss-cpu==1.8.0.post1
+pytrec-eval-terrier==0.5.10
+sentencepiece==0.2.0
+ir_datasets==0.6.1
+# FlagEmbedding at the exact commit used by ReasonEmbed and by all Reason2Vec runs
+FlagEmbedding @ git+https://github.com/FlagOpen/FlagEmbedding.git@dbc600560b2dadcc1514989092f7b849673bb67d
