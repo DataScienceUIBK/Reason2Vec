@@ -54,9 +54,9 @@ one dot product per document, no LLM at test time.
 - [Models and data](#-models-and-data)
 - [Quick start](#-quick-start)
 - [Results](#-results)
-- [Installation](#-installation)
+- [Installation](#%EF%B8%8F-installation)
 - [Reproduce the paper](#-reproduce-the-paper)
-- [Repository layout](#-repository-layout)
+- [Repository layout](#%EF%B8%8F-repository-layout)
 - [Citation](#-citation)
 
 ## 🔍 How Reason2Vec works
